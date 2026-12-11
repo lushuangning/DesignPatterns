@@ -11,7 +11,7 @@ class NewsAgency
 {
 public:
 	void attach(Subscriber* sub);
-	void deatch(Subscriber* sub);
+	void detach(Subscriber* sub);
 
 	virtual void notify(std::string msg) = 0;
 	virtual ~NewsAgency() {};

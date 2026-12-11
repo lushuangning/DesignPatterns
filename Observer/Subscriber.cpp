@@ -8,5 +8,5 @@ Subscriber::Subscriber(const std::string name, NewsAgency* news)
 
 void Subscriber::unsubscribe()
 {
-	m_news->deatch(this);
+	m_news->detach(this);
 }
